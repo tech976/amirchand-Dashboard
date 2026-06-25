@@ -1,0 +1,95 @@
+{
+  "source": "YouTube — Aeroplane Rice",
+  "type": "Brand-channel comments",
+  "total_videos": 19,
+  "total_views": 52586,
+  "total_comments": 8,
+  "sentiment_breakdown": {
+    "positive": 4,
+    "negative": 2,
+    "neutral": 2
+  },
+  "comments": [
+    {
+      "id": 1,
+      "date": "2021-12-12",
+      "author": "@suvodeep1000",
+      "video": "Aeroplane Rice Taste the Best",
+      "text": "Best rice",
+      "sentiment": "Positive",
+      "score": 2,
+      "keywords": "best"
+    },
+    {
+      "id": 2,
+      "date": "2022-08-16",
+      "author": "@AnkitPatel-lo2ir",
+      "video": "Aeroplane Basmati Rice",
+      "text": "World best my favourite basmati 1121 nice aroma and khila khila best testy 🍚🍚 rice.. mai mere cetruss mai aur restro mai daily use leta hu.. muje bahut salo se yahi quality personally bahut hi badhiya lagi hai aur mai kbhi dusre rice 🍚 ka try bhi nhi karta bus 1121 one of the best hai😋😋👌👌",
+      "sentiment": "Positive",
+      "score": 8,
+      "keywords": "best, favourite, aroma, khila khila, badhiya"
+    },
+    {
+      "id": 3,
+      "date": "2021-10-29",
+      "author": "@prasannakumar6221",
+      "video": "Aeroplane Basmati Rice",
+      "text": "Where is the Address Sir...",
+      "sentiment": "Neutral",
+      "score": 0,
+      "keywords": "info-seeking"
+    },
+    {
+      "id": 4,
+      "date": "2021-02-06",
+      "author": "@krishkrishnaskitchen9925",
+      "video": "Aeroplane Basmati Rice",
+      "text": "Very nice👍",
+      "sentiment": "Positive",
+      "score": 2,
+      "keywords": "nice, 👍"
+    },
+    {
+      "id": 5,
+      "date": "2021-09-14",
+      "author": "@aeroplanerice5423",
+      "video": "Aeroplane Basmati Rice",
+      "text": "Thanks a lot",
+      "sentiment": "Neutral",
+      "score": 0,
+      "keywords": "brand's own reply"
+    },
+    {
+      "id": 6,
+      "date": "2019-04-16",
+      "author": "@sanjaymodi970",
+      "video": "Aeroplane Basmati Rice",
+      "text": "Nice rice in india",
+      "sentiment": "Positive",
+      "score": 1,
+      "keywords": "nice"
+    },
+    {
+      "id": 7,
+      "date": "2026-04-03",
+      "author": "@dannydilbag7565",
+      "video": "AEROPLANE FMCG",
+      "text": "Lootera 😂😂😂😂 retailer ka paisa duba diya",
+      "sentiment": "Negative",
+      "score": -3,
+      "keywords": "lootera, retailer ka paisa duba diya"
+    },
+    {
+      "id": 8,
+      "date": "2023-09-12",
+      "author": "@patakha2693",
+      "video": "Aeroplane ✈️ Rice",
+      "text": "Aeroplane rice is fraud… you take basmati price and send mota rice.",
+      "sentiment": "Negative",
+      "score": -2,
+      "keywords": "fraud, basmati price for mota rice"
+    }
+  ],
+  "note": "Food and Travel channel (5.2M views, generic basmati cooking video) excluded — not brand sentiment."
+}

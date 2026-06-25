@@ -1,0 +1,36 @@
+{
+  "source": "Quora",
+  "type": "Pre-listing buzz",
+  "total_entries": 2,
+  "sentiment_breakdown": {
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1
+  },
+  "entries": [
+    {
+      "id": 1,
+      "type": "Post",
+      "author": "Mahesh",
+      "author_bio": "Contractor at Aringar Anna Government Arts College Karaikal",
+      "date": "Mar 23, 2026",
+      "title": "Amir Chand Jagdish Kumar IPO GMP, Date, Price, Analysis 2026",
+      "content": "The Amir Chand Jagdish Kumar IPO GMP is around ₹0–₹6, opens on 24 March 2026 with a price band of ₹201–₹212. Check issue size, lot size, face value, etc. (Includes affiliate link to trendytraders.in.)",
+      "views": 12,
+      "sentiment": "Neutral",
+      "theme": "Informational / promotional link post"
+    },
+    {
+      "id": 2,
+      "type": "Comment",
+      "author": "Mayank Solanki",
+      "author_bio": "(no bio shown)",
+      "date": "Mar 25, 2026",
+      "title": "Reply to Mahesh's post",
+      "content": "Latest live data — Amir Chand IPO: ₹201-212 | GMP: ₹7 (~3.3% gain) | Subscription: 1.19x (HNI 4.61x — strong demand!) | Live tracking link to ipocracker.com.",
+      "views": null,
+      "sentiment": "Positive",
+      "theme": "Bullish subscription / GMP commentary"
+    }
+  ]
+}

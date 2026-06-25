@@ -1,0 +1,386 @@
+{
+  "source": "Broker & Analyst Coverage",
+  "type": "IPO Forums + News/Broker + Public Forums + Stock platforms",
+  "total": 33,
+  "sub_breakdown": {
+    "IPO Forum": 20,
+    "Public Forum": 5,
+    "News/Broker": 6,
+    "Stock platform": 2
+  },
+  "sentiment_breakdown": {
+    "positive": 14,
+    "negative": 6,
+    "neutral": 4,
+    "mixed": 9
+  },
+  "key_headlines": [
+    {
+      "headline": "Weak Market Debut",
+      "source": "Goodreturns",
+      "date": "Apr 02 2026",
+      "note": "Shares listed at over 17% discount to issue price of ₹212",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Lower Circuit Streak",
+      "source": "Stock Forum - Groww",
+      "date": "Apr 06 2026",
+      "note": "Hit lower circuit for 5 consecutive sessions, dropping 43%",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Exchange Query on Price",
+      "source": "Regulatory - BSE",
+      "date": "Apr 10 2026",
+      "note": "Exchange seeks info; SEBI scrutiny on significant stock price changes",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Q3 PAT jumps 94% YoY",
+      "source": "Screener.in",
+      "date": "May 2026",
+      "note": "Profit before tax surged 103%; revenue growth strong",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "FY26 Annual Results",
+      "source": "Axis Direct",
+      "date": "May 2026",
+      "note": "Net profit rose 69.85% to ₹103.30 crore vs ₹60.82 crore",
+      "sentiment": "Positive"
+    }
+  ],
+  "entries": [
+    {
+      "platform": "IPO Forum (Chittorgarh)",
+      "sub": "IPO Forum",
+      "topic": "ACJK IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-01",
+      "title": "IPO Review",
+      "text": "ACJKEL is one of the leading players in Basmati Rice and has recently added few FMCG products. The company generates around 40% revenue from exports. Based on its recent financial data the issue appears aggressively priced. Only well-informed/cash surplus/risk seekers may park moderate funds for long term.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum (INDmoney)",
+      "sub": "IPO Forum",
+      "topic": "ACJK IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-01",
+      "title": "IPO Review",
+      "text": "This is a real operating business with clear scale improving profitability a recognized brand and a useful export presence. The company is not coming to market with a weak story. The biggest issue is not demand it is balance-sheet pressure. High debt negative operating cash flow and dependence on working capital make this a business where execution matters a lot.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum (Swastika Investmart)",
+      "sub": "IPO Forum",
+      "topic": "ACJK IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-01",
+      "title": "IPO Risk Analysis",
+      "text": "The IPO is priced higher than most of its peers leaving limited upside for investors. A return of 9.16% is not very attractive for a business of this nature. A significant portion of revenue comes from a limited number of clients. The absence of product liability insurance is a serious red flag for an export-oriented food company.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "IPO Forum (PaytmMoney)",
+      "sub": "IPO Forum",
+      "topic": "ACJK IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-01",
+      "title": "IPO Review",
+      "text": "The company has demonstrated revenue growth and improving margins over recent years. However the business remains working capital intensive and carries relatively high debt levels. At the upper price band the IPO appears moderately valued. Investors should assess debt levels working capital cycles export exposure and pricing comfort before participating.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum (MyInvestmentIdeas)",
+      "sub": "IPO Forum",
+      "topic": "ACJK IPO Analysis",
+      "author": "Suresh KP",
+      "date": "2026-03-01",
+      "title": "IPO Review",
+      "text": "Investors can consider limited exposure but avoid aggressive investment due to higher valuation.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum (Univest)",
+      "sub": "IPO Forum",
+      "topic": "ACJK IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-01",
+      "title": "IPO Subscription Review",
+      "text": "Brokers investors and research analysts have a positive outlook for the Amir Chand Jagdish Kumar IPO. Revenue grew 35% from FY24 to FY25 and PAT increased 25%.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "IPO Forum (IPOWatch)",
+      "sub": "IPO Forum",
+      "topic": "ACJK IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-01",
+      "title": "Long Term View",
+      "text": "As per the financials the IPO investors should apply the IPO for a long term.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Public Forum - Substack (Beat The Street)",
+      "sub": "Public Forum",
+      "topic": "ACJKEL Company Analysis",
+      "author": "Sj",
+      "date": "2026-03-25",
+      "title": "Comment on ACJKEL IPO Analysis",
+      "text": "Very nice presentations and insights. Good but I will stick with LT foods.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "Public Forum - Substack (Beat The Street)",
+      "sub": "Public Forum",
+      "topic": "ACJKEL Company Analysis",
+      "author": "Vipul Pandey",
+      "date": "2026-03-24",
+      "title": "Comment on ACJKEL IPO Analysis",
+      "text": "This is not listed correct??",
+      "sentiment": "Neutral"
+    },
+    {
+      "platform": "Public Forum - Substack (Beat The Street)",
+      "sub": "Public Forum",
+      "topic": "ACJKEL Company Analysis",
+      "author": "Beat The Street (Author)",
+      "date": "2026-03-24",
+      "title": "Analyst Opinion - Positive",
+      "text": "ACJKEL sits right at the inflection point of commodity to brand transition. Strong sourcing networks integrated operations and a growing distribution footprint. ACJKEL is just the right bet!",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Public Forum - Substack (Beat The Street)",
+      "sub": "Public Forum",
+      "topic": "ACJKEL Company Analysis",
+      "author": "Beat The Street (Author)",
+      "date": "2026-03-24",
+      "title": "Analyst Risk Note",
+      "text": "At current valuations the company appears expensive when compared to established peers. Despite building its FMCG presence it is commanding multiples closer to more mature and better-margin players.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "Public Forum - Substack (Beat The Street)",
+      "sub": "Public Forum",
+      "topic": "ACJKEL Company Analysis",
+      "author": "Beat The Street (Author)",
+      "date": "2026-03-24",
+      "title": "Analyst Observation - Advertising",
+      "text": "ACJKEL ad spend as a percentage of total expenses has consistently run below half a percent: 0.48% in FY23 0.47% in FY24 0.31% in FY25. For a consumer brand competing with KRBL and LT Foods this is remarkably lean.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Dilip Davda SEBI Analyst)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO Review",
+      "author": "Dilip Davda (SEBI Reg. Analyst INH000003127)",
+      "date": "2026-03-20",
+      "title": "Formal IPO Review - Conclusion",
+      "text": "ACJKEL is one of the leading players in Basmati Rice and has recently added few FMCG products. The company generates around 40% revenue from exports and Rice contributes over 99% of its total revenue. It is operating in a highly competitive and fragmented segment. Based on its recent financial data the issue appears aggressively priced. Only well-informed/cash surplus/risk seekers may park moderate funds for long term.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Broker Recommendations)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO",
+      "author": "Anand Rathi Share & Stock Brokers",
+      "date": "2026-03-01",
+      "title": "Broker Recommendation",
+      "text": "Apply",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Broker Recommendations)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO",
+      "author": "Axis Capital Ltd.",
+      "date": "2026-03-01",
+      "title": "Broker Recommendation",
+      "text": "Not Rated",
+      "sentiment": "Neutral"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Broker Recommendations)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO",
+      "author": "BP Equities Pvt. Ltd.",
+      "date": "2026-03-01",
+      "title": "Broker Recommendation",
+      "text": "Apply",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Broker Recommendations)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO",
+      "author": "Master Capital Services Ltd.",
+      "date": "2026-03-01",
+      "title": "Broker Recommendation",
+      "text": "Apply",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Broker Recommendations)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO",
+      "author": "SBICAP Securities Ltd.",
+      "date": "2026-03-01",
+      "title": "Broker Recommendation",
+      "text": "Apply",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Broker Recommendations)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO",
+      "author": "Swastika Investmart Ltd.",
+      "date": "2026-03-01",
+      "title": "Broker Recommendation",
+      "text": "Avoid - IPO is priced higher than most peers leaving limited upside. Absence of product liability insurance is a serious red flag.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Dilip Davda)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL Financials Commentary",
+      "author": "Dilip Davda (SEBI Analyst)",
+      "date": "2026-03-20",
+      "title": "Financial Analysis",
+      "text": "The issue appears aggressively priced discounting all near term positives. P/E stands at 36.12 based on FY25 earnings. PAT margins of 1.33% FY23 to 3.04% FY25 to 4.76% H1-FY26 show improvement direction but low ROCE of 9.16% H1-FY26 is a concern.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum - Chittorgarh (Dilip Davda)",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL Company Strengths",
+      "author": "Dilip Davda (SEBI Analyst)",
+      "date": "2026-03-20",
+      "title": "Strengths Analysis",
+      "text": "ACJKEL is ranked 3rd among peers in terms of revenue. It is among the few Indian branded rice players that have ventured into FMCG staples with fully integrated operations across the basmati rice value chain including procurement storage processing marketing and sales.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "IPO Forum - INDmoney",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-25",
+      "title": "Risk Assessment",
+      "text": "The biggest issue is not demand it is balance-sheet pressure. High debt of Rs 739.74 crore negative operating cash flow and dependence on working capital make this a business where execution matters a lot. Fresh capital can reduce interest pressure.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "IPO Forum - INDmoney",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL IPO Analysis",
+      "author": "Anonymous Analyst",
+      "date": "2026-03-25",
+      "title": "Business Strengths",
+      "text": "This is a real operating business with clear scale improving profitability a recognized brand and a useful export presence. Revenue from operations rose from Rs 1315.84 crore in FY23 to Rs 2001.64 crore in FY25 while profit after tax climbed from Rs 17.49 crore to Rs 60.82 crore.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "IPO Forum - Screener.in",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL Stock Discussion",
+      "author": "Screener Community",
+      "date": "2026-05-01",
+      "title": "Post-listing Update",
+      "text": "Board re-appointed KARS & Co. as internal auditor for FY 2026-27. Board approved audited FY26 results. Auditors issued unmodified opinion.",
+      "sentiment": "Neutral"
+    },
+    {
+      "platform": "IPO Forum - Screener.in",
+      "sub": "IPO Forum",
+      "topic": "ACJKEL Financials",
+      "author": "Screener Community",
+      "date": "2026-05-01",
+      "title": "Q3 FY26 Performance",
+      "text": "Amir Chand climbs after Q3 PAT jumps 94% YoY to Rs 35 crore. Profit before tax surged 103.76% YoY to Rs 47.74 crore in the quarter ended 31 December 2025.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "News - Business Standard",
+      "sub": "News/Broker",
+      "topic": "ACJKEL IPO Subscription",
+      "author": "Capital Market Desk",
+      "date": "2026-03-24",
+      "title": "Day 1 Subscription",
+      "text": "Amir Chand Jagdish Kumar Exports IPO subscribed 1.19 times on day one. The offer received bids for 2.25 crore shares against 1.89 crore shares on offer.",
+      "sentiment": "Neutral"
+    },
+    {
+      "platform": "News - ICICI Direct",
+      "sub": "News/Broker",
+      "topic": "ACJKEL IPO Subscription Final",
+      "author": "Capital Market Desk",
+      "date": "2026-03-30",
+      "title": "Final Subscription",
+      "text": "IPO subscribed 3.23 times overall. NII category subscribed 12.71 times retail 1.36 times QIB 1.11 times. Raised Rs 60 crore from 3 anchor investors.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "News - Goodreturns",
+      "sub": "News/Broker",
+      "topic": "ACJKEL Listing Day",
+      "author": "Market Desk",
+      "date": "2026-04-02",
+      "title": "Weak Market Debut",
+      "text": "Shares made a weak debut listing at over 17 percent discount to issue price of Rs 212. The stock hit lower circuit limits on both exchanges by close. Opened at Rs 195 then fell to end at Rs 175.50 the lower circuit limit.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "News - JM Financial",
+      "sub": "News/Broker",
+      "topic": "ACJKEL Listing Day",
+      "author": "Market Desk",
+      "date": "2026-04-02",
+      "title": "Debut Discount",
+      "text": "The stock debuted at Rs 195 marking a discount of 8.02% to the issue price. Trading at Rs 186.10 representing a discount of 12.22% compared with issue price of Rs 212.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "Stock Forum - Groww",
+      "sub": "Stock platform",
+      "topic": "ACJKEL Post-Listing",
+      "author": "Groww Community Desk",
+      "date": "2026-04-06",
+      "title": "Lower Circuit Streak",
+      "text": "Amir Chand Jagdish Kumar Exports shares hit the lower circuit for 5 consecutive sessions dropping 43% from IPO price. Experts suggest cautious approach amid valuation reassessment and geopolitical risks.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "News - ScanX",
+      "sub": "News/Broker",
+      "topic": "ACJKEL Singapore Subsidiary",
+      "author": "Corporate Affairs Desk",
+      "date": "2026-05-02",
+      "title": "FMCG Expansion",
+      "text": "Board approved incorporation of wholly-owned subsidiary Aeroplane FMCG Pte. Ltd. in Singapore for dealing in rice and FMCG products leveraging the parent company expertise in rice milling and export operations.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "News - ScanX",
+      "sub": "News/Broker",
+      "topic": "ACJKEL Q3 FY26 Results",
+      "author": "Corporate Affairs Desk",
+      "date": "2026-04-16",
+      "title": "Q3 Performance",
+      "text": "Company delivered strong performance with substantial growth in revenue and profitability. EBITDA for Q3 FY26 stood at Rs 75 crore growing 39.2% year-on-year from Rs 44.9 crore in Q3 FY25.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Stock Data - Axis Direct",
+      "sub": "Stock platform",
+      "topic": "ACJKEL FY26 Annual Results",
+      "author": "Market Desk",
+      "date": "2026-05-01",
+      "title": "Full Year Results",
+      "text": "Net profit rose 69.85% to Rs 103.30 crore in year ended March 2026 against Rs 60.82 crore previous year. Sales rose 14.26% to Rs 2287.14 crore against Rs 2001.65 crore.",
+      "sentiment": "Positive"
+    }
+  ]
+}

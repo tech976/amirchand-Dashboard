@@ -1,0 +1,101 @@
+{
+  "title": "Amir Chand Jagdish Kumar — Sentiment Dashboard",
+  "subtitle": "Cross-platform sentiment analysis: employer + customer + investor signals",
+  "prepared_by": "DigiVeritaz",
+  "date_range": "Apr 2018 – Jun 2026",
+  "kpis": {
+    "total_data_points": 895,
+    "platforms": 10,
+    "pre_listing_positive_pct": 23.5,
+    "post_listing_bearish_pct": 59.2,
+    "google_avg_rating": 4.1
+  },
+  "platforms": [
+    {
+      "id": "ambitionbox",
+      "label": "Ambitionbox",
+      "type": "Employee reviews",
+      "records": 6,
+      "color": "#9CA3AF"
+    },
+    {
+      "id": "google",
+      "label": "Google Review",
+      "type": "Customer reviews",
+      "records": 37,
+      "color": "#4F46E5"
+    },
+    {
+      "id": "youtube_aeroplane",
+      "label": "YouTube — Aeroplane Rice",
+      "type": "Brand-channel",
+      "records": 8,
+      "color": "#EF4444"
+    },
+    {
+      "id": "youtube_acjk",
+      "label": "YouTube — ACJK IPO",
+      "type": "Pre-listing",
+      "records": 296,
+      "color": "#F59E0B"
+    },
+    {
+      "id": "reddit",
+      "label": "Reddit r/IPO_India",
+      "type": "Post-listing",
+      "records": 23,
+      "color": "#FB923C"
+    },
+    {
+      "id": "quora",
+      "label": "Quora",
+      "type": "Affiliate/SEO",
+      "records": 2,
+      "color": "#A855F7"
+    },
+    {
+      "id": "moneycontrol",
+      "label": "MoneyControl Forum",
+      "type": "Post-listing",
+      "records": 323,
+      "color": "#06B6D4"
+    },
+    {
+      "id": "ecommerce",
+      "label": "E-commerce (Amazon + Flipkart)",
+      "type": "Customer reviews",
+      "records": 157,
+      "color": "#10B981"
+    },
+    {
+      "id": "broker_analyst",
+      "label": "Broker & Analyst",
+      "type": "IPO + News + Forums",
+      "records": 33,
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "trade_regulatory",
+      "label": "Trade & Regulatory",
+      "type": "B2B + SEBI/RHP",
+      "records": 10,
+      "color": "#EC4899"
+    }
+  ],
+  "narrative": {
+    "pre_listing": {
+      "tone": "Uniformly bullish",
+      "channels": "YouTube influencers (Anant Ladha, Vibhor Varshney, Sanjay Kathuria) + Quora affiliate posts",
+      "themes": "'Apply', 'Subscribe', 'HNI 4.61x — strong demand!', GMP commentary",
+      "data_points": "Subscription 1.19x  •  HNI 4.61x  •  Issue ₹201–212",
+      "implication": "Pre-IPO influencer ecosystem heavily promoted the issue"
+    },
+    "post_listing": {
+      "tone": "Sharply negative",
+      "channels": "MoneyControl forum (323 cmts), Reddit r/IPO_India (-43.5% OP loss)",
+      "themes": "'Fakir chand' meme, 'Pump and dump', 'SEBI should not allow', 'Paid YouTube reviews'",
+      "data_points": "CMP ₹119.79  •  ₹35k loss reported  •  44% of MC posts from single user (rajbha73)",
+      "implication": "Retail aftermath shows the bullish narrative did not survive listing"
+    }
+  }
+}

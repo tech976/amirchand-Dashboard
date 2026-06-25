@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACJK Sentiment Dashboard — DigiVeritaz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/vendor/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="app-header">
+        <div class="header-inner">
+            <div class="brand">
+                <div class="brand-mark"></div>
+                <div>
+                    <div class="brand-name">DigiVeritaz</div>
+                    <div class="brand-tagline">Cross-Platform Sentiment Analysis</div>
+                </div>
+            </div>
+            <div class="header-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Date range</span>
+                    <span class="meta-value" id="meta-date-range">Apr 2018 – Jun 2026</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Platforms</span>
+                    <span class="meta-value" id="meta-platforms">7</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Last updated</span>
+                    <span class="meta-value" id="meta-last-updated">—</span>
+                </div>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- TITLE BAR -->
+    <section class="title-section">
+        <div class="container">
+            <h1 class="page-title">Amir Chand Jagdish Kumar (Exports) Ltd.</h1>
+            <p class="page-subtitle">Cross-platform sentiment dashboard — employer, customer, IPO investor and forum signals</p>
+        </div>
+    </section>
+
+    <main class="container main-content">
+
+        <!-- KPI GRID -->
+        <section class="kpi-grid" id="kpi-grid">
+            <!-- KPI tiles will be injected here -->
+        </section>
+
+        <!-- ROW 1: Sentiment by Source + Narrative Arc -->
+        <section class="grid-2col">
+            <div class="card card-large">
+                <div class="card-header">
+                    <h2 class="card-title">Sentiment by source</h2>
+                    <span class="card-tag">9 platforms</span>
+                </div>
+                <div class="card-body">
+                    <div class="chart-wrapper" style="height: 340px;">
+                        <canvas id="chart-sentiment-by-source"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-large">
+                <div class="card-header">
+                    <h2 class="card-title">Pre-listing vs Post-listing narrative</h2>
+                    <span class="card-tag">Mar 2026 vs Apr–Jun 2026</span>
+                </div>
+                <div class="card-body" id="narrative-panel">
+                    <!-- Narrative panel injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ROW 2: MoneyControl Daily Trend (full width) -->
+        <section class="card card-full">
+            <div class="card-header">
+                <div>
+                    <h2 class="card-title">MoneyControl forum — daily sentiment trend</h2>
+                    <p class="card-subtitle">323 comments across 75 days (Apr 7 – Jun 20, 2026)</p>
+                </div>
+                <div class="card-actions">
+                    <div class="legend-inline">
+                        <span class="legend-dot" style="background: var(--c-positive)"></span> Positive
+                        <span class="legend-dot" style="background: var(--c-negative); margin-left:1rem"></span> Negative
+                        <span class="legend-dot" style="background: var(--c-neutral); margin-left:1rem"></span> Neutral
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="chart-wrapper" style="height: 340px;">
+                    <canvas id="chart-mc-daily-trend"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROW 3: Theme breakdown + User concentration -->
+        <section class="grid-2col">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Top themes — MoneyControl</h2>
+                    <span class="card-tag">323 comments</span>
+                </div>
+                <div class="card-body">
+                    <div class="chart-wrapper" style="height: 320px;">
+                        <canvas id="chart-themes"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h2 class="card-title">User concentration</h2>
+                        <p class="card-subtitle">Top 10 most active users on MoneyControl</p>
+                    </div>
+                    <span class="card-tag tag-warning">Bias flag</span>
+                </div>
+                <div class="card-body">
+                    <div class="chart-wrapper" style="height: 320px;">
+                        <canvas id="chart-users"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROW 4: E-commerce product quality (NEW) -->
+        <section class="grid-2col">
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <h2 class="card-title">E-commerce — product complaints</h2>
+                        <p class="card-subtitle">Recurring themes across 45 negative Amazon + Flipkart reviews</p>
+                    </div>
+                    <span class="card-tag tag-warning">Quality risk</span>
+                </div>
+                <div class="card-body">
+                    <div class="chart-wrapper" style="height: 320px;">
+                        <canvas id="chart-complaints"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">E-commerce star rating distribution</h2>
+                    <span class="card-tag">157 reviews · avg 3.7★</span>
+                </div>
+                <div class="card-body">
+                    <div class="chart-wrapper" style="height: 320px;">
+                        <canvas id="chart-ecom-stars"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROW 5: Reddit narrative + Google reviews -->
+        <section class="grid-2col">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Reddit thread — sentiment breakdown</h2>
+                    <span class="card-tag">r/IPO_India · 23 comments</span>
+                </div>
+                <div class="card-body" id="reddit-panel">
+                    <!-- Reddit panel injected here -->
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Google Reviews — star distribution</h2>
+                    <span class="card-tag">37 reviews · 4.1★</span>
+                </div>
+                <div class="card-body">
+                    <div class="chart-wrapper" style="height: 300px;">
+                        <canvas id="chart-google-stars"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROW 5: Comment Explorer (full width, filterable) -->
+        <section class="card card-full">
+            <div class="card-header">
+                <div>
+                    <h2 class="card-title">Comment explorer</h2>
+                    <p class="card-subtitle">Search and filter across all data sources</p>
+                </div>
+                <div class="card-actions explorer-controls">
+                    <input type="text" id="explorer-search" placeholder="Search comments…" class="explorer-search">
+                    <select id="explorer-source" class="explorer-select">
+                        <option value="">All sources</option>
+                    </select>
+                    <select id="explorer-sentiment" class="explorer-select">
+                        <option value="">All sentiments</option>
+                        <option value="positive">Positive</option>
+                        <option value="neutral">Neutral</option>
+                        <option value="negative">Negative</option>
+                    </select>
+                </div>
+            </div>
+            <div class="card-body" style="padding: 0;">
+                <div class="table-wrapper">
+                    <table class="data-table" id="explorer-table">
+                        <thead>
+                            <tr>
+                                <th>Source</th>
+                                <th>Date</th>
+                                <th>Author/User</th>
+                                <th>Comment</th>
+                                <th>Sentiment</th>
+                            </tr>
+                        </thead>
+                        <tbody id="explorer-tbody">
+                            <!-- Rows injected here -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-footer">
+                    <span id="explorer-count">Loading…</span>
+                    <div class="pager">
+                        <button id="explorer-prev" class="btn-pager">‹ Prev</button>
+                        <span id="explorer-page">Page 1</span>
+                        <button id="explorer-next" class="btn-pager">Next ›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROW 6: Drill-down platform cards -->
+        <section class="card card-full">
+            <div class="card-header">
+                <h2 class="card-title">Platform-by-platform breakdown</h2>
+            </div>
+            <div class="card-body">
+                <div class="platform-grid" id="platform-grid">
+                    <!-- Platform cards injected here -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- DRILL-DOWN MODAL -->
+    <div class="drill-overlay" id="drill-overlay" hidden>
+        <div class="drill-modal" role="dialog" aria-modal="true" aria-labelledby="drill-title">
+            <div class="drill-header">
+                <div>
+                    <h3 class="drill-title" id="drill-title">Details</h3>
+                    <p class="drill-subtitle" id="drill-subtitle"></p>
+                </div>
+                <button class="drill-close" id="drill-close" aria-label="Close">&times;</button>
+            </div>
+            <div class="drill-toolbar">
+                <input type="text" id="drill-search" class="drill-search" placeholder="Search within these records…">
+                <span class="drill-count" id="drill-count"></span>
+            </div>
+            <div class="drill-body" id="drill-body"><!-- records injected --></div>
+        </div>
+    </div>
+
+    <footer class="app-footer">
+        <div class="container">
+            <div class="footer-content">
+                <span>DigiVeritaz · Internal use only · Methodology: rule-based English + Hinglish lexicon with negation handling</span>
+                <span class="footer-meta">Built with vanilla HTML/CSS/JS + Chart.js · No build step required</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data-loader.js"></script>
+    <script src="assets/js/drilldown.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

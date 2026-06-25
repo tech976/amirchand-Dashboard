@@ -1,0 +1,134 @@
+{
+  "source": "Trade & Regulatory",
+  "type": "IndiaMart B2B + SEBI/RHP regulatory disclosures",
+  "total": 10,
+  "sub_breakdown": {
+    "B2B Trade": 7,
+    "Regulatory": 3
+  },
+  "sentiment_breakdown": {
+    "positive": 6,
+    "negative": 3,
+    "neutral": 0,
+    "mixed": 1
+  },
+  "risk_flags": [
+    {
+      "title": "Exchange Query on Price",
+      "text": "Amir Chand Jagdish Kumar Exports Ltd faces significant stock price changes. Exchange seeks info. SEBI mandates disclosure. Company to respond with relevant details.",
+      "source": "Regulatory - BSE/SEBI"
+    },
+    {
+      "title": "Litigation Risk",
+      "text": "The company and its promoters are currently involved in legal proceedings including criminal proceedings and material civil litigation. Any adverse judgment in any of these cases can harm the company operations.",
+      "source": "RHP Disclosure - SEBI"
+    },
+    {
+      "title": "Industrial Zoning Risk",
+      "text": "The company packaging unit and that of its subsidiary in Delhi are located in non-conforming industrial areas under the Delhi Master Plan 2021. Such areas are subject to redevelopment norms and regulatory approvals.",
+      "source": "RHP Disclosure - SEBI"
+    }
+  ],
+  "entries": [
+    {
+      "platform": "Trade Platform (IndiaMart)",
+      "sub": "B2B Trade",
+      "topic": "Company Profile",
+      "reviewer": "Company (self-description)",
+      "date": "",
+      "title": "B2B Profile",
+      "text": "The high nutritional value low fat content easy digestibility and above all the rich distinct aroma of Indian Basmati give it its enviable stature. These processes are meticulously followed to ensure a true Aeroplane Basmati rice perfectly tapered ends uniformly long grain pristine white lustre and appetizing aroma.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Trade Platform (IndiaMART Gurgaon)",
+      "sub": "B2B Trade",
+      "topic": "Company Profile",
+      "reviewer": "Company (self-description)",
+      "date": "",
+      "title": "B2B About",
+      "text": "Aeroplane Rice has acclaimed a reputation of a highly professional and trusted company in the rice industry which is known for providing best quality at competitive price. Our rice is marketed in more than 74 countries.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Regulatory - BSE/SEBI",
+      "sub": "Regulatory",
+      "topic": "ACJKEL Price Movement Query",
+      "reviewer": "BSE Exchange",
+      "date": "2026-04-10",
+      "title": "Exchange Query on Price",
+      "text": "Amir Chand Jagdish Kumar Exports Ltd faces significant stock price changes. Exchange seeks info. SEBI mandates disclosure. Company to respond with relevant details.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "RHP Disclosure - SEBI",
+      "sub": "Regulatory",
+      "topic": "ACJKEL Legal Proceedings",
+      "reviewer": "Company Risk Disclosure",
+      "date": "2026-03-01",
+      "title": "Litigation Risk",
+      "text": "The company and its promoters are currently involved in legal proceedings including criminal proceedings and material civil litigation. Any adverse judgment in any of these cases can harm the company operations.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "RHP Disclosure - SEBI",
+      "sub": "Regulatory",
+      "topic": "ACJKEL Regulatory Risk",
+      "reviewer": "Company Risk Disclosure",
+      "date": "2026-03-01",
+      "title": "Industrial Zoning Risk",
+      "text": "The company packaging unit and that of its subsidiary in Delhi are located in non-conforming industrial areas under the Delhi Master Plan 2021. Such areas are subject to redevelopment norms and regulatory approvals.",
+      "sentiment": "Negative"
+    },
+    {
+      "platform": "Trade Platform - IndiaMart Distributors",
+      "sub": "B2B Trade",
+      "topic": "ACJKEL Supplier Rating",
+      "reviewer": "Pannalal Bansilal (Pune Distributor)",
+      "date": "",
+      "title": "Supplier Rating",
+      "text": "Aeroplane Super Steam rice 25kg long grain. Distributor rated 3.7 out of 5 by buyers.",
+      "sentiment": "Mixed"
+    },
+    {
+      "platform": "Trade Platform - IndiaMart Distributors",
+      "sub": "B2B Trade",
+      "topic": "ACJKEL Supplier Rating",
+      "reviewer": "Sudarshan Trading Co (Sidhpur)",
+      "date": "",
+      "title": "Supplier Rating",
+      "text": "Tibar Basmati Aeroplane brand 30kg PP bag. Distributor rated 4.3 out of 5 by buyers.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Trade Platform - IndiaMart Distributors",
+      "sub": "B2B Trade",
+      "topic": "ACJKEL Supplier Rating",
+      "reviewer": "D K Trading (Ahmedabad)",
+      "date": "",
+      "title": "Supplier Rating",
+      "text": "La Taste Aeroplane 5kg fully polished. Distributor rated 4.5 out of 5 by buyers.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Trade Platform - IndiaMart Distributors",
+      "sub": "B2B Trade",
+      "topic": "ACJKEL Supplier Rating",
+      "reviewer": "Ramdevji Traders (Ahmedabad)",
+      "date": "",
+      "title": "Supplier Rating",
+      "text": "Aeroplane Basmati Rice supplier rated 4.8 out of 5 by buyers.",
+      "sentiment": "Positive"
+    },
+    {
+      "platform": "Trade Platform - IndiaMart Distributors",
+      "sub": "B2B Trade",
+      "topic": "ACJKEL Supplier Rating",
+      "reviewer": "Sunita Agri Exports (Mumbai)",
+      "date": "",
+      "title": "Supplier Rating",
+      "text": "Aeroplane Basmati Rice supplier rated 5 out of 5 by buyers.",
+      "sentiment": "Positive"
+    }
+  ]
+}

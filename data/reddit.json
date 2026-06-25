@@ -1,0 +1,272 @@
+{
+  "source": "Reddit r/IPO_India",
+  "type": "Retail investor thread",
+  "total_comments": 23,
+  "post_title": "Amir chand jagdish kumar",
+  "op": "ObjectivePerformer97",
+  "post_upvotes": 10,
+  "op_loss_pct": -43.5,
+  "op_loss_inr": -6454.7,
+  "op_avg_price": 212,
+  "current_price": 119.79,
+  "sentiment_breakdown": {
+    "positive": 0,
+    "negative": 17,
+    "neutral": 6
+  },
+  "comments": [
+    {
+      "id": 1,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": false,
+      "parent": null,
+      "text": "[POST] I did a blunder by investing in this IPO and can't recover from it what should I do now to recover my amount or at least I can exit with few negative returns. (70 shares at avg ₹212, current ₹119.79, loss ₹6,454.70 / 43.5%)",
+      "upvotes": 10,
+      "sentiment": "Negative",
+      "theme": "OP loss / advice-seeking"
+    },
+    {
+      "id": 2,
+      "user": "CumdripLord",
+      "is_op": false,
+      "is_reply": false,
+      "parent": null,
+      "text": "I sold it lost around 5k",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "Retail loss"
+    },
+    {
+      "id": 3,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 2,
+      "text": "That's good",
+      "upvotes": 1,
+      "sentiment": "Neutral",
+      "theme": "Sarcastic agreement"
+    },
+    {
+      "id": 4,
+      "user": "CumdripLord",
+      "is_op": false,
+      "is_reply": true,
+      "parent": 3,
+      "text": "How is it good?",
+      "upvotes": 1,
+      "sentiment": "Neutral",
+      "theme": "Clarifying question"
+    },
+    {
+      "id": 5,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 4,
+      "text": "I'm nearly around 6k to lose I said good in the sense that you exited from this shit issue.",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "Calls IPO 'shit issue'"
+    },
+    {
+      "id": 6,
+      "user": "Affectionate-Cat6644",
+      "is_op": false,
+      "is_reply": false,
+      "parent": null,
+      "text": "Should not have applied for ipo in such weak market especially when a war is going on",
+      "upvotes": 5,
+      "sentiment": "Negative",
+      "theme": "Market timing critique"
+    },
+    {
+      "id": 7,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 6,
+      "text": "Yeah it was my mistake probably i shouldn't have applied for IPO",
+      "upvotes": 2,
+      "sentiment": "Negative",
+      "theme": "OP regret"
+    },
+    {
+      "id": 8,
+      "user": "Logical-Ride6070",
+      "is_op": false,
+      "is_reply": false,
+      "parent": null,
+      "text": "The journey of amir chand to fakir chand 😂 Btw mere ek dost ne bhi gmasti me apply Kiya tha but suggested him to exit early as possible luckily he exited at 182 on very first day",
+      "upvotes": 5,
+      "sentiment": "Negative",
+      "theme": "'Fakir chand' meme + exit at ₹182"
+    },
+    {
+      "id": 9,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 8,
+      "text": "Your friend made a good decision by exit from this issue very first day but i'm trapped badly in fakir chand",
+      "upvotes": 2,
+      "sentiment": "Negative",
+      "theme": "OP 'trapped in fakir chand'"
+    },
+    {
+      "id": 10,
+      "user": "Obvious-Display-6694",
+      "is_op": false,
+      "is_reply": false,
+      "parent": null,
+      "text": "100 to 120 valuation ok avg and wait or sell after avg",
+      "upvotes": 1,
+      "sentiment": "Neutral",
+      "theme": "Technical advice"
+    },
+    {
+      "id": 11,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 10,
+      "text": "Should have to wait for it to get stable",
+      "upvotes": 1,
+      "sentiment": "Neutral",
+      "theme": "OP hold consideration"
+    },
+    {
+      "id": 12,
+      "user": "Charming_Battle_5072",
+      "is_op": false,
+      "is_reply": false,
+      "parent": null,
+      "text": "AMIR 😢",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "Emoji-only lament"
+    },
+    {
+      "id": 13,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 12,
+      "text": "Garib bro",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "OP 'I am poor bro'"
+    },
+    {
+      "id": 14,
+      "user": "Charming_Battle_5072",
+      "is_op": false,
+      "is_reply": true,
+      "parent": 13,
+      "text": "Now your officially long term holder or else you have to exit and live with remaining - satisfaction and when it grows you regret.",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "Long-term hold advice (forced)"
+    },
+    {
+      "id": 15,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 14,
+      "text": "How long I'll have to hold it?",
+      "upvotes": 1,
+      "sentiment": "Neutral",
+      "theme": "Question"
+    },
+    {
+      "id": 16,
+      "user": "Charming_Battle_5072",
+      "is_op": false,
+      "is_reply": true,
+      "parent": 15,
+      "text": "Too long like atleast a year. I also in same shit. Its now 4 months. I'm 35k loss in Bharat coal at 44 price buying in like 1.3 capital invested on this ipo on listed day. ... Nowadays its pure manipulation or High valuation prices. ... My suggestion is Exit or Forget your money.",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "₹35k loss; 'pure manipulation' allegation"
+    },
+    {
+      "id": 17,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 16,
+      "text": "Oh gosh 35k is a huge amount to lose, Thanks for your valuable suggestion it helps me to take a decision in exiting from this shit issue",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "OP decides to exit"
+    },
+    {
+      "id": 18,
+      "user": "Charming_Battle_5072",
+      "is_op": false,
+      "is_reply": true,
+      "parent": 17,
+      "text": "I holding this for like 4 months still not increasing or break even to exist. ... your case its private one which is pump and dump types company in export. Even the name say it all.",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "'Pump and dump' allegation"
+    },
+    {
+      "id": 19,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 18,
+      "text": "I'm going to hold for at least 1 month to see positive results if luck is in my favour.",
+      "upvotes": 1,
+      "sentiment": "Neutral",
+      "theme": "OP holds for 1 month"
+    },
+    {
+      "id": 20,
+      "user": "Damn_2",
+      "is_op": false,
+      "is_reply": false,
+      "parent": null,
+      "text": "Welcome to long term investor club",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "Sarcastic forced-LT-investor jab"
+    },
+    {
+      "id": 21,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 20,
+      "text": "Don't see any option other than this",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "OP resignation"
+    },
+    {
+      "id": 22,
+      "user": "RaiSinaHills",
+      "is_op": false,
+      "is_reply": false,
+      "parent": null,
+      "text": "Someone told in IPO review that if this company couldn't make profit in its product manufacturing which is high margin business then how will it make profits in exporting the same products which is low margin business and competition is already high",
+      "upvotes": 1,
+      "sentiment": "Negative",
+      "theme": "Fundamental thesis-critique"
+    },
+    {
+      "id": 23,
+      "user": "ObjectivePerformer97",
+      "is_op": true,
+      "is_reply": true,
+      "parent": 22,
+      "text": "I've trapped by seeing paid reviews in YouTube and got taste of my own medicine i should've stayed away",
+      "upvotes": 0,
+      "sentiment": "Negative",
+      "theme": "'Paid YouTube reviews' allegation"
+    }
+  ]
+}
